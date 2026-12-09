@@ -92,21 +92,26 @@ Feedback: *"I asked but it just told me to decide on my own?"* — identical pat
 
 **Iteration → v1.2:** Added refuse + redirect structure, judgment-oriented answer format, updated conversation starters to match what mom actually asked for.
 
+**Test 2 — Second Test, GPT v1.2**
+
+Mom used the GPT independently for a real stock she had just purchased (LG이노텍, ₩920,000):
+- *"응 아직은 좀 광범위하지만 그래도 좀더 상세해진거 같아"* — "It's still a bit broad, but it feels more detailed than before"
+
+Instead of walking away (Test 1), she sent follow-up requests: a price band for short-term spikes, and whether to hold or take profit after a drop. Both sit at the legal line — so they became the spec for v1.3.
+
+**Iteration → v1.3 (same night):** Added short-term spike/drop handling, supply/demand reads (foreign investor and program trading flows), and price bands framed as "확인 구간" (confirmation ranges) instead of buy/sell prices.
+
+**Test 3 — Third Test, GPT v1.3**
+
+Mom kept using it on the same stock and replied about 20 minutes later. Key quotes:
+- *"이렇게 보여주니까 일일이 찾지 않아도 되고 브리핑해주는 비서처럼 아주 좋아"* — "It's like having a briefing secretary, I don't have to search one by one anymore"
+- *"저번보다 좀더 외국인 수급동향과 프로그램 매매등 추정해서 알려주어 투자결정에 좀더 유리해졌어"* — "Compared to last time, the foreign investor flow and program trading estimates make investment decisions easier"
+
 **Environment Photo — Mom using the GPT**
 
 ![Mom using Today's Stock GPT](./mom_using_gpt.jpg)
 
-*Mom's phone showing the GPT response to "가격밴드결정해줘" (decide the price band for me). The screen shows the v1.2 refuse + redirect structure in action: one-sentence refusal → immediate judgment material with watch/wait/caution bands. Photo taken with permission.*
-
----
-
-**Test 2 — Second Test, GPT v1.2**
-
-Mom used the GPT independently for a real stock she had just purchased (LG이노텍, ₩920,000). Key quotes:
-- *"이렇게 보여주니까 일일이 찾지 않아도 되고 브리핑해주는 비서처럼 아주 좋아"* — "It's like having a briefing secretary, I don't have to search one by one anymore"
-- *"저번보다 좀더 외국인 수급동향과 프로그램 매매등 추정해서 알려주어 투자결정에 좀더 유리해졌어"* — "Better than last time for investment decisions"
-
-Instead of walking away (Test 1), mom sent follow-up feature requests — engagement over abandonment.
+*Mom's phone showing the GPT v1.3 response to "가격밴드결정해줘" (decide the price band for me): one-sentence refusal → immediate judgment material with "확인 구간" (confirmation ranges) and a "관심 구간" band. Photo taken with permission.*
 
 **KakaoTalk feedback screenshots** (Korean — translations provided inline above):
 
@@ -114,10 +119,10 @@ Instead of walking away (Test 1), mom sent follow-up feature requests — engage
 *Test 1 feedback: "I asked but it just told me to decide on my own?" — triggered the v1.1 → v1.2 rebuild.*
 
 ![KakaoTalk feedback — Test 2 (v1.2)](./kakao_feedback_2.png)
-*Test 2 feedback: "It's like having a briefing secretary — I don't have to search one by one anymore."*
+*Test 2 feedback: "It's still a bit broad, but it feels more detailed" — followed by requests for price bands and hold/sell guidance, which triggered v1.3.*
 
-![KakaoTalk feedback — Mom satisfied (final)](./kakao_feedback_3.jpg)
-*Final feedback: Mom confirmed satisfaction after the iteration. Used the GPT for a real purchase decision (LG이노텍, ₩920,000).*
+![KakaoTalk feedback — Test 3 (v1.3)](./kakao_feedback_3.jpg)
+*Test 3 feedback: "It's like having a briefing secretary" and "better than last time" on foreign investor flows. Used the GPT for a real purchase decision (LG이노텍, ₩920,000).*
 
 ---
 
@@ -138,7 +143,7 @@ flowchart TD
         Q6["Paste report or news screenshot\n(translation request)"]
     end
 
-    subgraph GPT["⚙️ Today's Stock — Custom GPT\nSystem Prompt v1.2"]
+    subgraph GPT["⚙️ Today's Stock — Custom GPT\nSystem Prompt v1.3"]
         RULE["Absolute Rule Check\nNo buy/sell/timing recommendations"]
         WEB["Web Search\n(live prices & news)"]
         LOGIC["Response Logic\nJudgment / Translation / News"]
@@ -228,7 +233,7 @@ Yes. Every decision in this project traces back to mom specifically — not to a
 The design decisions are mine. I rejected the all-in-one GPT, the KakaoTalk bot, the voice mode, the recommendation framing, the report-style answer structure — all of them came from AI, and I pushed back on all of them with reasons grounded in the research. The Design Argument came from my answers to questions about my mom — my observations, my reasoning, my relationship with her. AI organized the words. The thinking was mine.
 
 **Did I verify?**
-Yes. Two rounds of testing with mom on her actual device. First Contact (v1.1) failed — she walked away with nothing, same pattern as why she gave up on ChatGPT for stocks originally. That failure drove the v1.2 rebuild. The second test used v1.2 on a real stock she had just purchased (LG이노텍, ₩920,000). She called it "like a briefing secretary" and said it's better than searching one by one. She sent follow-up feature requests — which means she engaged instead of giving up. A final check confirmed she was satisfied with the result. The loop was closed.
+Yes. Three rounds of testing with mom on her actual device. First Contact (v1.1) failed — she walked away with nothing, same pattern as why she gave up on ChatGPT for stocks originally. That failure drove the v1.2 rebuild. The second test used v1.2 on a real stock she had just purchased (LG이노텍, ₩920,000): "still a bit broad, but more detailed," followed by requests for price bands and hold/sell guidance — she engaged instead of giving up. Those requests drove v1.3 the same night. In the third test she called it "like a briefing secretary" and noticed the new supply/demand information was better than last time. The loop was closed.
 
 **Would I teach this?**
 The thing worth teaching is that the hardest design problem in this project wasn't technical — it was the central conflict between what mom wanted most (buy/sell signals) and what the GPT legally couldn't give her. The resolution wasn't to ignore one side or the other. It was to reframe: don't substitute the decision, lower the cost of making it. That's a transferable idea. When what the user wants and what you can give are in direct conflict, the answer is usually somewhere in the middle — and finding that middle is the design work.

@@ -1,6 +1,6 @@
 # Research Documentation — Today's Stock (Project 3)
 
-> Last updated: 2026-05-27 (post-Second Test feedback incorporated)
+> Last updated: 2026-05-27 (Second and Third Test feedback incorporated)
 
 ---
 
@@ -25,8 +25,9 @@
   - "I asked but it just told me to decide on my own?"
   - "What I want: 1. Look at the U.S. market from the night before and predict the direction of the Korean stock market today"
   - "2. Decide buy/sell boundaries"
-- *(Second test feedback, 2026-05-27 — verbatim, via KakaoTalk):*
+- *(Second test feedback, v1.2, 2026-05-27 — verbatim, via KakaoTalk):*
   - "응 아직은 좀 광범위하지만 그래도 좀더 상세해진거 같아" *(Yes, it's still a bit broad, but it feels more detailed than before)*
+- *(Third test feedback, v1.3, 2026-05-27 — verbatim, via KakaoTalk):*
   - "이렇게 보여주니까 일일이 찾지 않아도 되고 브리핑해주는 비서처럼 아주 좋아. 글고 한국 시장을 미리 예측 할수 있게 되어 좋아" *(It's like having a briefing secretary — I don't have to search one by one anymore)*
   - "저번보다 좀더 외국인 수급동향과 프로그램 매매등 추정해서 알려주어 투자결정에 좀더 유리해졌어" *(Better than last time — more info on foreign flows and program trading)*
 
@@ -98,7 +99,7 @@ In First Contact, when the GPT responded with "investment decisions are yours to
 ---
 
 ## 7. Evidence Status
-- ✅ Verbatim quotes: First Contact feedback + Second test KakaoTalk messages
+- ✅ Verbatim quotes: First Contact feedback + Second and Third test KakaoTalk messages
 - ✅ Environment photo: Mom using GPT on her phone (with permission)
 - ✅ Holdings confirmed: Samsung Electronics, SK Hynix, Nvidia, Tesla
 - ✅ Real-world use confirmed: Mom used GPT for actual purchase decision (LG이노텍, ₩920,000)

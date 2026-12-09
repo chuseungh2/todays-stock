@@ -35,9 +35,9 @@ The original reason mom stopped using ChatGPT for stocks was the "flight inciden
 
 The thesis went through six evolutions — KakaoTalk digest, bot, invisible AI layer, single all-in-one GPT, unified mom GPT, and finally a topic-specific GPT family with Today's Stock as the first instance. That much iteration on the core idea put the project about a week behind schedule, which compressed everything that came after.
 
-**3 — A third iteration round wasn't possible**
+**3 — The third iteration was fast, and the tension remains**
 
-The ideal loop is: First Contact → iteration → second test → third iteration. The core loop closed — mom tested v1.2 on a real purchase she had just made — but there wasn't time to address her follow-up requests (price bands, hold/sell guidance during drops). Those requests are still in the legally prohibited zone, so the design tension remains unresolved at the feature level.
+The loop ran three times: First Contact (v1.1) → second test on a real purchase (v1.2) → her follow-up requests (price bands, hold/sell guidance during drops) went into v1.3 the same night → third test, where she called it "like a briefing secretary." But v1.3 answers those requests with conditions and confirmation ranges, not calls. What she wants most is still in the legally prohibited zone, so the design tension remains unresolved at the feature level.
 
 ---
 
